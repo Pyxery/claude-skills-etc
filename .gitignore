@@ -1,0 +1,13 @@
+*
+!.gitignore
+!agents/
+!agents/**
+!commands/
+!commands/**
+!skills/
+!skills/**
+!rules/
+!rules/**
+!hooks.json
+!settings.json
+!settings.local.json

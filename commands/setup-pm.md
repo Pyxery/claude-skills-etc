@@ -1,0 +1,1 @@
+/Users/leonardLandsberger/.claude/skill-repos/everything-claude-code/commands/setup-pm.md

@@ -1,0 +1,1 @@
+/Users/leonardLandsberger/.claude/skill-repos/commands/workflows/smart-fix.md

@@ -1,0 +1,1 @@
+/Users/leonardLandsberger/.claude/skill-repos/everything-claude-code/rules/common/coding-style.md

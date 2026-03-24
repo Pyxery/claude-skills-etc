@@ -1,0 +1,1 @@
+/Users/leonardLandsberger/.claude/skill-repos/superpowers/commands/write-plan.md

@@ -1,0 +1,1 @@
+/Users/leonardLandsberger/.claude/skill-repos/commands/tools/k8s-manifest.md
